@@ -1,4 +1,4 @@
-import{U as he}from"./index-CJJG3wkf.js";import{a as $t}from"./docxtemplater-DO4HwNO-.js";function ve(t,e){for(var n=0;n<e.length;n++){const r=e[n];if(typeof r!="string"&&!Array.isArray(r)){for(const i in r)if(i!=="default"&&!(i in t)){const a=Object.getOwnPropertyDescriptor(r,i);a&&Object.defineProperty(t,i,a.get?a:{enumerable:!0,get:()=>r[i]})}}}return Object.freeze(Object.defineProperty(t,Symbol.toStringTag,{value:"Module"}))}var ge={getImageXml:function(e,n){return(`<w:drawing>
+import{U as he}from"./index-BOK07bn9.js";import{a as $t}from"./docxtemplater-P0gv2QtA.js";function ve(t,e){for(var n=0;n<e.length;n++){const r=e[n];if(typeof r!="string"&&!Array.isArray(r)){for(const i in r)if(i!=="default"&&!(i in t)){const a=Object.getOwnPropertyDescriptor(r,i);a&&Object.defineProperty(t,i,a.get?a:{enumerable:!0,get:()=>r[i]})}}}return Object.freeze(Object.defineProperty(t,Symbol.toStringTag,{value:"Module"}))}var ge={getImageXml:function(e,n){return(`<w:drawing>
 		<wp:inline distT="0" distB="0" distL="0" distR="0">
 			<wp:extent cx="`+n[0]+'" cy="'+n[1]+`"/>
 			<wp:effectExtent l="0" t="0" r="0" b="0"/>
