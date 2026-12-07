@@ -1,5 +1,5 @@
 // Caches the app shell only (never report data). Bump VERSION on deploy-breaking changes.
-const VERSION = 'lapork3-v11'
+const VERSION = 'lapork3-v12'
 const BASE = new URL(self.registration.scope).pathname // '/' or '/lapor-k3/'
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll([BASE, BASE + 'manifest.webmanifest', BASE + 'icon-192.png'])))
